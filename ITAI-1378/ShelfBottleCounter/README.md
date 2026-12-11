@@ -16,4 +16,6 @@ On 24 images the detector counted 24 bottles against 25 reference bottles. Nine 
 
 If the primary source becomes unavailable, use the pinned BeerBB-1K revision. To test whether the detector works on real shelves, evaluate empty and multi-bottle scenes separately. Free Colab CPU is the planned runtime.
 
-[Proposal](docs/proposal.pdf) · [Tool usage](docs/AI_usage_log.md)
+[Proposal](docs/MD_Wu_Yunze_ITAI1378.pdf) · [Final slides](docs/presentation.pdf) · [Tool usage](docs/AI_usage_log.md)
+
+The [portable notebook](notebooks/ShelfBottleCounter.ipynb) uses a pinned dataset revision. Install the packages in requirements.txt, start Jupyter, and run the cells in order. The archived CSV comes from the original Colab evaluation.
