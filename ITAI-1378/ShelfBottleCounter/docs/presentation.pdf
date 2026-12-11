@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 8 /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 209 >>
+stream
+BT /F 30 Tf 35 365 Td (Shelf Bottle Counter) Tj ET
+BT /F 17 Tf 35 293 Td (Yunze Wu | ITAI 1378 | Tier 1) Tj ET
+BT /F 17 Tf 35 263 Td (Count visible bottles and keep each detection available for review.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 250 >>
+stream
+BT /F 30 Tf 35 365 Td (Inventory review) Tj ET
+BT /F 17 Tf 35 293 Td (A shelf total tells a worker how many bottles the system counted.) Tj ET
+BT /F 17 Tf 35 263 Td (Bounding boxes show where it counted them and make a mistake easier to find.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 258 >>
+stream
+BT /F 30 Tf 35 365 Td (Detection pipeline) Tj ET
+BT /F 17 Tf 35 293 Td (RGB photograph  >  SSDLite320 MobileNetV3  >  bottle boxes  >  count) Tj ET
+BT /F 17 Tf 35 263 Td (Use pretrained COCO weights and retain bottle detections scoring at least 0.50.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 344 >>
+stream
+BT /F 30 Tf 35 365 Td (Demonstration) Tj ET
+BT /F 17 Tf 35 293 Td (Open the notebook and run the evaluation and inspect_photo cells.) Tj ET
+BT /F 17 Tf 35 263 Td (The unlabeled path saves a marked image and a JSON file with coordinates.) Tj ET
+BT /F 17 Tf 35 233 Td (On image 0000.jpg it returned zero detections; no reference was used.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 307 >>
+stream
+BT /F 30 Tf 35 365 Td (Evaluation) Tj ET
+BT /F 17 Tf 35 293 Td (24 labeled BeerBB-1K photographs, sampled with seed 1378.) Tj ET
+BT /F 17 Tf 35 263 Td (The detector predicted 24 bottles; annotations contained 25.) Tj ET
+BT /F 17 Tf 35 233 Td (Only 9 of 24 photographs were exactly correct \(37.5%\).) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 367 >>
+stream
+BT /F 30 Tf 35 365 Td (What the totals hide) Tj ET
+BT /F 17 Tf 35 293 Td (Image 0166 contained one labeled bottle. The detector predicted four.) Tj ET
+BT /F 17 Tf 35 263 Td (This single image contributes three absolute count errors. Compare its marked) Tj ET
+BT /F 17 Tf 35 233 Td (image with the annotation before attributing the extra detections to a cause.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 364 >>
+stream
+BT /F 30 Tf 35 365 Td (Baseline and limits) Tj ET
+BT /F 17 Tf 35 293 Td (Mean absolute error was 0.79 bottles per image. A constant-one baseline got) Tj ET
+BT /F 17 Tf 35 263 Td (23 of 24 counts right because most photographs contained exactly one bottle.) Tj ET
+BT /F 17 Tf 35 233 Td (Evaluate empty shelves and crowded scenes separately before field use.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 450] /Resources << /Font << /F 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 231 >>
+stream
+BT /F 30 Tf 35 365 Td (Reproduction) Tj ET
+BT /F 17 Tf 35 293 Td (GitHub: github.com/YuznW/Yunze-Wu-AI-Portfolio) Tj ET
+BT /F 17 Tf 35 263 Td (Open ITAI-1378 / ShelfBottleCounter for code, data access and per-image results.) Tj ET
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000162 00000 n 
+0000000232 00000 n 
+0000000357 00000 n 
+0000000616 00000 n 
+0000000741 00000 n 
+0000001041 00000 n 
+0000001166 00000 n 
+0000001474 00000 n 
+0000001601 00000 n 
+0000001996 00000 n 
+0000002123 00000 n 
+0000002481 00000 n 
+0000002608 00000 n 
+0000003026 00000 n 
+0000003153 00000 n 
+0000003568 00000 n 
+0000003695 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+3977
+%%EOF
